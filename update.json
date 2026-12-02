@@ -1,9 +1,9 @@
 {
-  "version": "1.0.50",
-  "build_number": 51,
+  "version": "1.0.51",
+  "build_number": 52,
   "minimum_build_number": 0,
   "apk_url": "https://github.com/about-shihab/rail-pro/releases/latest/download/Rail-Pro.apk",
   "ipa_url": "https://github.com/about-shihab/rail-pro/releases/latest/download/RailPro.ipa",
-  "sha256": "601b9956f74d19dfd7fbb8235821a7e5559e82721e9df979afdf6dfa222cb6bf",
-  "size_bytes": 66127488
+  "sha256": "db56c355e4d1ecd3cf2e2db39a1612b1479f7c7767a1b7bf9123ccb58627e946",
+  "size_bytes": 66045568
 }
